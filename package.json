@@ -43,8 +43,8 @@
     "compile:wasm": "cp ./node_modules/mupdf/dist/mupdf-wasm.wasm dist/",
     "compile": "bun compile:binary && bun compile:wasm",
     "run:binary": "./dist/ppu-pdf-bin",
-    "lint": "prettier --check ./src",
-    "lint:fix": "prettier --write ./src",
+    "lint": "bun fmt --check ./src",
+    "lint:fix": "bun fmt ./src",
     "demo": "bunx -y serve -l 3331 ."
   },
   "devDependencies": {
@@ -53,7 +53,6 @@
     "mitata": "latest",
     "onnxruntime-node": "1.26.0",
     "ppu-paddle-ocr": "^6.2.0",
-    "prettier": "^3.8.1",
     "tsx": "latest",
     "typescript": "latest",
     "uglify-js": ">=2.4.24"
